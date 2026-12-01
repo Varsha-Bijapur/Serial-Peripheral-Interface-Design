@@ -1,4 +1,4 @@
-SPI stands for Serial Peripheral Interface 
+**SPI stands for Serial Peripheral Interface **
 
 An SPI master core refers to the central component within a microcontroller or microprocessor that manages communication using the SPI protocol. 
 
@@ -8,8 +8,8 @@ SPI Protocol: SPI is a synchronous serial communication interface that allows fu
 - MISO (Master in Slave Out): Slave(s) send data back to the master on this line. 
 - Slave Select: Optional signal used by the master to select a particular slave device for communication.
 
- 
-SPI Master Core Functionality: 
+ **
+SPI Master Core Functionality: **
    - Generating the clock signal (SCK) to synchronize data transmission. 
    - Controlling the data output (MOSI) to send data to the selected slave device. 
    - Managing the data input (MISO) to receive data from the slave device(s). 
@@ -22,7 +22,7 @@ The SPI master core often supports configuration options such as clock frequency
 
 Overall, the SPI master core plays a crucial role in enabling efficient and reliable serial communication between a microcontroller and peripheral devices in embedded systems and other applications where SPI is utilized. 
 
-SPI Architecture
+**SPI Architecture**
 
 <img width="758" height="310" alt="image" src="https://github.com/user-attachments/assets/dade97d1-c2e0-4edb-b633-99cd6162ef0c" />
 
