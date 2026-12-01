@@ -41,7 +41,6 @@ always@(posedge wb_clk_in or posedge wb_rst) //always blocks run concurrently
         cnt<={{`SPI_DIVIDER_LEN{1'b0}},1'b1}; 
  end 
     else 
-9 
  
  begin 
         cnt<= cnt+1; 
@@ -89,7 +88,6 @@ always@(posedge wb_clk_in or posedge wb_rst)
      begin 
       if(~sclk_out) 
         begin 
-10 
  
          if(cnt==divider) 
   begin 
